@@ -1,0 +1,5 @@
+show: displays changes made to files in the staging area
+log: displays overview of commit changes
+checkout: revert a file back to its state in a previous commit
+init: create a new git repository
+reset: undo commits
