@@ -6,4 +6,6 @@
 *.o
 *.so
 *.obj
+*.exp
+.vs/
 build/
